@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch | AI Movie Recommender</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <main class="app-container">
+        <header>
+            <h1 class="logo">Cine<span>Match</span></h1>
+            <p class="tagline">Discovery Powered by Data Science</p>
+        </header>
+
+        <section class="search-section">
+            <div class="glass-card search-card">
+                <input type="text" id="movieInput" placeholder="Enter a movie you love..." autocomplete="off">
+                <button id="searchBtn">Find Matches</button>
+            </div>
+        </section>
+
+        <section id="resultsSection" class="results-grid"></section>
+
+        <div id="loader" class="loader hidden">
+            <div class="spinner"></div>
+            <p>Scanning 950,000 titles...</p>
+        </div>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
