@@ -26,12 +26,18 @@ With over 940,000 entries, this project implements several optimizations:
 
 ## 🏃 How to Run
 
-1. Ensure the `data_movies_clean.xlsx` file is in the project directory.
-2. Run the script:
+1. **Download the Dataset**: Due to file size limits, the `data_movies_clean.xlsx` file is not included in this repository. 
+   - Download it from [Kaggle](https://www.kaggle.com/datasets/mustafasayed1181/movies-metadata-cleaned-dataset-19002025).
+   - Place the file in the project root directory.
+2. Ensure you have the required libraries installed:
    ```bash
-   python movie_recommender.py
+   pip install pandas scikit-learn numpy openpyxl fastapi uvicorn
    ```
-3. Enter any movie title—from black-and-white classics to 2024/2025 blockbusters.
+3. Run the application:
+   ```bash
+   python app.py
+   ```
+4. Open your browser at `http://127.0.0.1:8000`.
 
 ## 📂 Dataset Source
 
